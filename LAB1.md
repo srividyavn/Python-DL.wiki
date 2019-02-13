@@ -151,3 +151,13 @@ output:
 ![](https://github.com/srividyavn/Python-DL/blob/master/Lab/Lab1/documentation/output_webscrapping2.png)
 
 ![](https://github.com/srividyavn/Python-DL/blob/master/Lab/Lab1/documentation/output_webscrapping3.png)
+
+Conclusion:
+
+We have learnt how to write basic programs in python using string operations, data structures, lists, tuples, dictionary, web scrapping, inheritance etc.
+
+Reference links:
+
+https://www.geeksforgeeks.org/python-programming-language/
+
+https://www.tutorialspoint.com/python/python_dictionary.htm

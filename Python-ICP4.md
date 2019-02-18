@@ -2,6 +2,8 @@ Name: Naga Srividya Varanasi
 
 class ID - 16269844
 
+youtube link: https://youtu.be/m1BwPrWIox0
+
 Implement programs using scikit-learn library.
 
 1.Implement Naïve Bayes method using scikit-learn. Use iris dataset available in
@@ -40,7 +42,6 @@ For support vector machine: The model is accurate for classifying setosa and ver
 References:
 
 https://medium.com/@rabinpoudyal1995/train-test-split-and-cross-validation-in-python-434ecba10909
-
 
 
 

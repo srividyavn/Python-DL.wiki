@@ -6,6 +6,14 @@ Chandra Sekhar Pentakota (class ID-27)
 
 Pujitha Koppanathi (class ID-12)
 
+Github link:
+
+https://github.com/srividyavn/Python-DL/tree/master/Lab/Lab2
+
+Youtube Link:
+
+https://youtu.be/u77GD0ugWlE
+
 Introduction:
 
 This report is about python programming using several concepts in python and machine learning.
